@@ -1,0 +1,12 @@
+{
+    "name": "dropc/autocarga",
+    "description": "Lab Autoload PSR4",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/",
+            "Database\\": "src/Database/"
+        }
+    },
+    "require": {}
+}
